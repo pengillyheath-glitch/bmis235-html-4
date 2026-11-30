@@ -1,1 +1,98 @@
-/* Source file index.html. The full local project is available in the downloaded starter ZIP. */
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hypothesis Testing Lab | Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">H₀</span><span>HYPOTHESIS <b>LAB</b></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a class="active" href="index.html">Home</a>
+      <a href="learn.html">Learn</a>
+      <a href="simulator.html">Simulator</a>
+      <a href="practice.html">Practice</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR STATISTICS STUDY SPACE</p>
+        <h1>Make sense of<br><span>the numbers.</span></h1>
+        <p class="hero-text">A step-by-step place to learn hypothesis testing, visualize statistical decisions, and practice solving problems independently.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="learn.html">Start learning <span>→</span></a>
+          <a class="button button-ghost" href="practice.html">Go to practice</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Illustration of a normal distribution curve">
+        <div class="visual-top"><span>HYPOTHESIS TEST</span><span class="live-pill">LEARNING MODE</span></div>
+        <div class="curve-card">
+          <div class="curve-heading"><span>Normal distribution</span><span class="muted">Illustrative</span></div>
+          <svg viewBox="0 0 520 245" role="img" aria-label="Bell curve with shaded tail regions">
+            <defs><linearGradient id="curveFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#42bda6" stop-opacity=".36"/><stop offset="1" stop-color="#42bda6" stop-opacity=".02"/></linearGradient></defs>
+            <path d="M30 205 C95 205 116 198 150 160 C187 116 207 32 260 25 C313 32 333 116 370 160 C404 198 425 205 490 205 L490 205 L30 205Z" fill="url(#curveFill)"/>
+            <path d="M30 205 C95 205 116 198 150 160 C187 116 207 32 260 25 C313 32 333 116 370 160 C404 198 425 205 490 205" fill="none" stroke="#42bda6" stroke-width="4" stroke-linecap="round"/>
+            <path d="M30 205H490" stroke="#9eabc0" stroke-width="1.5"/>
+            <path d="M260 25V205" stroke="#f1b85b" stroke-dasharray="5 6" stroke-width="2"/>
+            <text x="260" y="226" fill="#c4d0df" text-anchor="middle" font-size="12">μ₀</text>
+            <text x="38" y="193" fill="#f1b85b" font-size="11">Rejection region</text>
+            <text x="260" y="14" fill="#c4d0df" text-anchor="middle" font-size="11">Test statistic distribution</text>
+          </svg>
+          <div class="curve-legend"><span><i class="legend-teal"></i> Distribution</span><span><i class="legend-gold"></i> Reference point</span></div>
+        </div>
+        <div class="visual-footer"><span>UNDERSTAND THE PROCESS</span><span>01 / 05</span></div>
+      </div>
+    </section>
+
+    <section class="section intro-section">
+      <div class="section-heading">
+        <p class="eyebrow">YOUR LEARNING PATH</p>
+        <h2>Build understanding, <span>one step at a time.</span></h2>
+        <p>Work through the same five-step procedure used in your course, then put your understanding into practice.</p>
+      </div>
+      <div class="step-strip">
+        <div class="step-item"><span>01</span><b>State hypotheses</b><small>H₀ and H₁</small></div>
+        <div class="step-item"><span>02</span><b>Choose alpha</b><small>Significance level</small></div>
+        <div class="step-item"><span>03</span><b>Select a test</b><small>z, t, or other statistic</small></div>
+        <div class="step-item"><span>04</span><b>Set the rule</b><small>Critical value</small></div>
+        <div class="step-item"><span>05</span><b>Make a decision</b><small>Interpret the result</small></div>
+      </div>
+    </section>
+
+    <section class="section tools-section">
+      <div class="section-heading split-heading"><div><p class="eyebrow">STUDY TOOLS</p><h2>Choose how to <span>practice.</span></h2></div><p>Use the visual tools to understand the ideas, then test yourself with course-aligned questions.</p></div>
+      <div class="tool-grid">
+        <a class="tool-card simulator-card" href="simulator.html">
+          <div class="tool-icon">⌁</div><span class="card-kicker">INTERACTIVE TOOL 01</span><h3>Visual Simulator</h3><p>Explore test direction, significance levels, critical values, and p-value decisions with a live visual.</p><span class="card-link">Open simulator <b>↗</b></span>
+        </a>
+        <a class="tool-card practice-card" href="practice.html">
+          <div class="tool-icon">✓</div><span class="card-kicker">INTERACTIVE TOOL 02</span><h3>Practice Center</h3><p>Answer questions about hypotheses, test selection, Type I and II errors, and interpreting results.</p><span class="card-link">Start practicing <b>↗</b></span>
+        </a>
+        <a class="tool-card learn-card" href="learn.html">
+          <div class="tool-icon">≡</div><span class="card-kicker">REFERENCE GUIDE</span><h3>Learn the Process</h3><p>Review the five-step procedure and see how each step fits into a complete problem.</p><span class="card-link">Review the guide <b>↗</b></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section reflection-section">
+      <div class="reflection-panel">
+        <div><p class="eyebrow">PROJECT REFLECTION</p><h2>Did it work?</h2><p class="reflection-intro">This section is part of the assignment. Complete it after using the tools and asking a classmate to test the site.</p></div>
+        <div class="reflection-fields">
+          <label>How did you use the tools?<textarea placeholder="Describe which tools you used and what you practiced."></textarea></label>
+          <label>Did the website help address your learning problem? How do you know?<textarea placeholder="Describe what became clearer or what is still difficult."></textarea></label>
+          <label>Who tested the website, what feedback did they give, and what did you change?<textarea placeholder="Add your classmate's feedback and the change you made."></textarea></label>
+          <label>What did you decide, and what did AI help build?<textarea placeholder="Explain your role in choosing the problem, checking content, and evaluating the tools."></textarea></label>
+          <p class="form-note">These responses are not saved or submitted. Write your final reflection in your assignment document.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">H₀</span><span>HYPOTHESIS <b>LAB</b></span></a><span>Statistics study project · Built for learning</span></footer>
+</body>
+</html>

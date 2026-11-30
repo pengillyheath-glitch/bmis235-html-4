@@ -1,1 +1,31 @@
-/* Source file simulator.html. The full local project is available in the downloaded starter ZIP. */
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Simulator | Hypothesis Testing Lab</title><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script></head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">H₀</span><span>HYPOTHESIS <b>LAB</b></span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav"><a href="index.html">Home</a><a href="learn.html">Learn</a><a class="active" href="simulator.html">Simulator</a><a href="practice.html">Practice</a></nav></header>
+<main class="page-main">
+  <section class="page-hero"><p class="eyebrow">INTERACTIVE STUDY TOOL 01</p><h1>Visual <span>simulator.</span></h1><p>Change the test direction, significance level, and test statistic to explore how a hypothesis-testing decision works.</p></section>
+  <section class="simulator-layout">
+    <div class="control-panel">
+      <div class="panel-heading"><span class="panel-icon">⌁</span><div><h2>Set up your test</h2><p>Adjust the inputs below.</p></div></div>
+      <label class="field-label" for="tailType">Alternative hypothesis / test direction</label>
+      <select id="tailType"><option value="two">Two-tailed (≠)</option><option value="right">Right-tailed (&gt;)</option><option value="left">Left-tailed (&lt;)</option></select>
+      <label class="field-label" for="alpha">Significance level (α)</label>
+      <select id="alpha"><option value="0.10">0.10</option><option value="0.05" selected>0.05</option><option value="0.01">0.01</option></select>
+      <label class="field-label" for="statistic">Illustrative standardized test statistic (z)</label>
+      <div class="range-row"><input id="statistic" type="range" min="-3.5" max="3.5" step="0.1" value="1.8"><output id="statValue">1.8</output></div>
+      <div class="input-note">This simulator uses the standard normal (z) curve to illustrate the decision rule. It is not a substitute for choosing the correct z- or t-test in a course problem.</div>
+      <button class="button button-primary full-button" id="resetSim">Reset example</button>
+    </div>
+    <div class="visual-panel">
+      <div class="panel-heading"><div><p class="eyebrow">LIVE VISUALIZATION</p><h2>Normal curve</h2></div><span class="live-pill">UPDATING LIVE</span></div>
+      <div class="chart-wrap"><svg id="simChart" viewBox="0 0 700 340" role="img" aria-label="Standard normal curve showing rejection region and observed z statistic"></svg></div>
+      <div class="chart-legend"><span><i class="legend-teal"></i> Non-rejection region</span><span><i class="legend-gold"></i> Rejection region</span><span><i class="legend-white"></i> Observed statistic</span></div>
+      <div class="result-grid"><div class="result-box"><small>CRITICAL VALUE(S)</small><strong id="criticalValue">±1.96</strong></div><div class="result-box"><small>OBSERVED Z</small><strong id="observedValue">1.8</strong></div><div class="result-box"><small>DECISION</small><strong id="decision">Do not reject H₀</strong></div></div>
+      <div class="explanation-box" id="simExplanation" aria-live="polite"></div>
+    </div>
+  </section>
+  <section class="callout compact-callout"><div><p class="eyebrow">NEXT STEP</p><h2>Check your understanding.</h2><p>Try questions about test direction, hypotheses, and decision rules.</p></div><a class="button button-primary" href="practice.html">Go to practice →</a></section>
+</main>
+<footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">H₀</span><span>HYPOTHESIS <b>LAB</b></span></a><span>Statistics study project · Built for learning</span></footer>
+</body></html>
