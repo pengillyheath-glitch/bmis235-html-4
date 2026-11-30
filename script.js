@@ -1,0 +1,1 @@
+/* Source file script.js. The full local project is available in the downloaded starter ZIP. */
