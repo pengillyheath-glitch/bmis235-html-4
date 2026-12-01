@@ -30,3 +30,10 @@
 .lesson-video span{font-size:.68rem;letter-spacing:.12em;font-weight:800;color:#53d0b7}
 .lesson-video a{color:#53d0b7;font-weight:700;text-decoration:none}
 .lesson-video a:hover{text-decoration:underline}
+
+/* Student's required problem statement at the top of the homepage */
+.problem-statement{max-width:1180px;margin:1.5rem auto 0;padding:1.5rem 1.75rem;border:1px solid rgba(140,165,190,.22);border-radius:16px;background:rgba(255,255,255,.035)}
+.problem-statement h2{margin:.25rem 0 .9rem;font-size:1.35rem}
+.problem-statement p:not(.eyebrow){margin:.45rem 0;color:var(--muted,#aebbd0);line-height:1.55}
+.problem-statement p b{color:var(--text,#f5f7fb)}
+@media(max-width:700px){.problem-statement{margin:1rem 1rem 0;padding:1.2rem}}
