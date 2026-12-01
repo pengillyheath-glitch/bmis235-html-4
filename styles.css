@@ -24,3 +24,9 @@
 .resource-card small{color:#53d0b7;font-weight:700;margin-top:.2rem}
 .resource-note{font-size:.86rem;line-height:1.6;color:var(--muted,#aebbd0);margin-top:1rem}
 @media(max-width:700px){.resource-grid{grid-template-columns:1fr}}
+
+/* Video links embedded within the relevant lesson cards */
+.lesson-video{display:flex;flex-wrap:wrap;align-items:baseline;gap:.45rem;margin:1.1rem 0 0;padding-top:.85rem;border-top:1px solid rgba(140,165,190,.18);font-size:.9rem;line-height:1.5}
+.lesson-video span{font-size:.68rem;letter-spacing:.12em;font-weight:800;color:#53d0b7}
+.lesson-video a{color:#53d0b7;font-weight:700;text-decoration:none}
+.lesson-video a:hover{text-decoration:underline}
