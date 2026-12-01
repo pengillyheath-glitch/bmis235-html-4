@@ -49,9 +49,9 @@ document.querySelector('.menu-toggle')?.addEventListener('click', () => {
   function render(){
     const a=Number(alpha.value), z=Number(stat.value), type=tail.value;
     let low,high,critLabel,reject;
-    if(type==='two'){low=invNorm(a/2);high=invNorm(1-a/2);critLabel=`±${high.toFixed(2)}`;reject=Math.abs(z)>high;}
-    else if(type==='right'){low=invNorm(1-a);high=Infinity;critLabel=`${low.toFixed(2)}`;reject=z>low;}
-    else {low=-Infinity;high=invNorm(a);critLabel=`${high.toFixed(2)}`;reject=z<high;}
+    if(type==='two'){low=invNorm(a/2);high=invNorm(1-a/2);critLabel=`±${high.toFixed(2)}`;reject=Math.abs(z)>=high;}
+    else if(type==='right'){low=invNorm(1-a);high=Infinity;critLabel=`${low.toFixed(2)}`;reject=z>=low;}
+    else {low=-Infinity;high=invNorm(a);critLabel=`${high.toFixed(2)}`;reject=z<=high;}
     criticalValue.textContent=critLabel; observedValue.textContent=z.toFixed(1);statValue.textContent=z.toFixed(1);
     decision.textContent=reject?'Reject H₀':'Do not reject H₀';
     const shade=(from,to,color)=>{if(!Number.isFinite(from))from=-3.5;if(!Number.isFinite(to))to=3.5;from=Math.max(-3.5,from);to=Math.min(3.5,to);if(from>=to)return '';let d=`M${xMap(from)} 270 `;for(let x=from;x<=to;x+=.04)d+=`L${xMap(x)} ${yMap(x)} `;d+=`L${xMap(to)} 270 Z`;return `<path d="${d}" fill="${color}" opacity=".95"/>`;};
@@ -72,7 +72,7 @@ document.querySelector('.menu-toggle')?.addEventListener('click', () => {
       <text x="55" y="288" text-anchor="middle" fill="#aebdd0" font-size="10">-3.5</text><text x="350" y="288" text-anchor="middle" fill="#aebdd0" font-size="10">0</text><text x="645" y="288" text-anchor="middle" fill="#aebdd0" font-size="10">3.5</text>`;
     const p=type==='two'?Math.min(1,2*(1-cdf(Math.abs(z)))):type==='right'?1-cdf(z):cdf(z);
     const comparison=reject?`The observed z statistic is in the rejection region. Since it crosses the critical value, reject H₀ at α = ${a.toFixed(2)}.`:`The observed z statistic is not in the rejection region. Do not reject H₀ at α = ${a.toFixed(2)}.`;
-    explanation.innerHTML=`<b>${comparison}</b><br>For this standard-normal illustration, the approximate p-value is ${p.toFixed(4)}. ${p<a?'It is smaller than α.':'It is not smaller than α.'} The p-value is calculated from the selected tail direction.`;
+    explanation.innerHTML=`<b>${comparison}</b><br>For this standard-normal illustration, the approximate p-value is ${p.toFixed(4)}. ${p<=a?'It is less than or equal to α.':'It is greater than α.'} The p-value is calculated from the selected tail direction.`;
   }
   [tail,alpha,stat].forEach(el=>el.addEventListener('input',render));
   reset.addEventListener('click',()=>{tail.value='two';alpha.value='0.05';stat.value='1.8';render();});
