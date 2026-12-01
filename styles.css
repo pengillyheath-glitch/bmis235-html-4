@@ -43,3 +43,9 @@
 .problem-statement p{margin:.3rem 0;line-height:1.55}
 .problem-statement b{color:#53d0b7}
 @media(max-width:1240px){.problem-statement{margin-left:1.25rem;margin-right:1.25rem}}
+
+/* Homepage problem statement — compact card matching the site's dashboard styling */
+body .problem-statement{box-sizing:border-box;width:calc(100% - 56px);max-width:1200px;margin:28px auto 0;padding:20px 26px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;border:1px solid #dfe7ee;border-left:4px solid #2fb99f;border-radius:13px;background:#f4f7fa;color:#17243b}
+body .problem-statement p{margin:0;color:#5f6e82;font-size:13px;line-height:1.6}
+body .problem-statement p b{display:block;margin-bottom:4px;color:#14213b;font-size:10px;letter-spacing:1.1px;text-transform:uppercase}
+@media(max-width:700px){body .problem-statement{width:calc(100% - 36px);margin-top:18px;padding:17px 19px;grid-template-columns:1fr;gap:12px}}
